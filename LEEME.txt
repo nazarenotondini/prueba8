@@ -1,0 +1,19 @@
+# Portfolio de Nazareno Tondini - Versión v17 (Fix Contraste & Música)
+
+Esta versión soluciona los problemas de legibilidad y añade la sección de música solicitada.
+
+## Cambios Importantes
+1. **Contraste Mejorado:** Se ha oscurecido el fondo de la sección principal (Hero) y añadido sombras al texto para garantizar que se lea perfectamente sobre cualquier foto.
+2. **Nueva Sección "Música":** Añadida en 3er lugar, con reproductores de Spotify integrados para "Episodio Piloto" y "DesNudos".
+3. **Legibilidad General:** Textos ajustados en la sección "Sobre Mí" para mejor contraste.
+
+## Instrucciones de Instalación (GitHub Pages)
+
+1. **Descarga** el archivo `naza_portfolio_v17.zip`.
+2. **Descomprime** el archivo en tu computadora.
+3. **Sube el CONTENIDO** de la carpeta descomprimida a tu repositorio de GitHub.
+   - Asegúrate de que el archivo `index.html` esté en la raíz.
+4. **Espera unos minutos** a que GitHub Pages actualice.
+5. **Visita tu sitio.**
+
+¡Ahora tu portfolio es mucho más legible y completo!
